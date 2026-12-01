@@ -7,6 +7,7 @@ class node:
 class priorityQueue:
     def __init__(self):
         self.front=self.rear=None
+        
     def enqueue(self, new_node):
         # for front or 1st position
         if self.front==None:   #first node to be inserted
