@@ -1,4 +1,4 @@
-
+from typing import List
 def sumOfUnique(nums: List[int]) -> int:
     total = 0
 
