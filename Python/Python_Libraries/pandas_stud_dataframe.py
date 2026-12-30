@@ -10,7 +10,6 @@ df = pd.DataFrame(data)
 
 print("Student Records:")
 print(df)
-
 print("\nFirst Two Records:")
 print(df.head(2))
 
